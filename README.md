@@ -102,3 +102,35 @@ Three machine learning classification algorithms were trained and evaluated:
 The Random Forest Classifier achieved the highest accuracy of **87.34%** among the three models.
 
 Therefore, the Random Forest model was selected as the final model and saved using Joblib for integration with the Streamlit application.
+
+## Installation & Usage
+
+Follow these steps to run the project locally.
+
+### 1. Clone the Repository
+
+```bash
+git clone https://github.com/mohammadahsan28/Vehicle-Fuel-Efficiency-Prediction.git
+```
+
+### 2. Navigate to the Project Folder
+
+```bash
+cd Vehicle-Fuel-Efficiency-Prediction
+```
+
+### 3. Install Required Libraries
+
+```bash
+pip install -r requirements.txt
+```
+
+### 4. Run the Streamlit Application
+
+```bash
+streamlit run vehicle_fuel_efficiency_deployment.py
+```
+
+### 5. Access the Application
+
+After running the command, Streamlit will provide a local URL. Open it in your web browser to use the application.
