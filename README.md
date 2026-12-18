@@ -31,4 +31,37 @@ details and obtain fuel efficiency predictions.
 - Streamlit
 - Jupyter Notebook
 
-  
+## 📊 Dataset Information
+
+The project uses a vehicle fuel efficiency dataset containing information about different vehicle specifications.
+
+**Dataset Details:**
+- Total Records: 398
+- Total Columns: 9
+- Target Variable: MPG (Miles Per Gallon)
+- Missing Values: Horsepower contains 6 missing values.
+
+The dataset is used to understand how vehicle characteristics influence fuel efficiency.
+
+## 🛠️ Technologies Used
+
+| Technology | Purpose |
+|---|---|
+| Python | Programming language |
+| Pandas | Data manipulation and cleaning |
+| NumPy | Numerical operations |
+| Matplotlib | Data visualization |
+| Scikit-learn | Machine Learning model |
+| Streamlit | Web application development |
+| Pickle | Saving and loading trained models |
+
+## ⚙️ Project Workflow
+
+1. Data Collection
+2. Data Cleaning and Preprocessing
+3. Exploratory Data Analysis (EDA)
+4. Feature Selection
+5. Model Training
+6. Model Evaluation
+7. Model Deployment using Streamlit
+8. Fuel Efficiency Prediction
