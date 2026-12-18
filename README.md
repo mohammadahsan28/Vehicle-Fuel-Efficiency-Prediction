@@ -65,3 +65,40 @@ The dataset is used to understand how vehicle characteristics influence fuel eff
 6. Model Evaluation
 7. Model Deployment using Streamlit
 8. Fuel Efficiency Prediction
+
+## Machine Learning Models
+
+The project uses three classification algorithms to predict vehicle fuel-efficiency categories based on the vehicle's specifications.
+
+### MPG Categories
+
+The numerical MPG values are converted into four fuel-efficiency categories using `pandas.cut()`.
+
+| MPG Range | Category |
+|---|---|
+| 0–20 MPG | Low MPG |
+| 20–30 MPG | Medium MPG |
+| 30–40 MPG | High MPG |
+| 40–100 MPG | Very High MPG |
+
+### Models Implemented
+
+Three machine learning classification algorithms were trained and evaluated:
+
+1. **Decision Tree Classifier**
+2. **Logistic Regression**
+3. **Random Forest Classifier**
+
+### Model Accuracy Comparison
+
+| Model | Accuracy |
+|---|---:|
+| Decision Tree Classifier | 74.68% |
+| Logistic Regression | 78.48% |
+| Random Forest Classifier | **87.34%** |
+
+### Final Model Selection
+
+The Random Forest Classifier achieved the highest accuracy of **87.34%** among the three models.
+
+Therefore, the Random Forest model was selected as the final model and saved using Joblib for integration with the Streamlit application.
